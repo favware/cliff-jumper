@@ -45,7 +45,7 @@
     "conventional-recommended-bump": "^11.2.0",
     "execa": "^9.6.1",
     "git-cliff": "^2.14.2",
-    "js-yaml": "^4.3.3",
+    "js-yaml": "^5.6.1",
     "semver": "^7.8.6",
     "smol-toml": "^1.9.1"
   },
